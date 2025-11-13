@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💌 Untuk Cintaku, Nafa Sayanggg</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="music-player">
+        <audio id="background-music" loop>
+            <source src="Images/audio.mp3.mp3" type="audio/mpeg">
+        </audio>
+        <p style="font-size:0.8em; color:#999; margin-top:-10px;">
+            <span style="color:#ff4081">🎶</span> Sentuh layar untuk memutar lagu romantis!
+        </p>
+    </div>
+
+    <div id="content-area" class="container">
+        </div>
+
+    
+    <script>
+        // Data konten untuk setiap halaman/slide (Total 4 Slide)
+        const slides = [
+            // SLIDE 0: INTRO (Pesan Utama)
+            {
+                id: 'intro',
+                html: `
+                    <h1>Halo Sayangku, Nafaaa ❤️</h1>
+                    <img src="Images/foto_awal.png" alt="Foto Kenangan Kita" class="profile-img">
+                    <p class="message-intro">
+                        Setiap kali kamu buka halaman ini, aku ingin kamu tahu satu hal:
+                    </p>
+                    <div class="love-message">
+                        <span class="heart-icon">💖</span>
+                        <p>"Kamu adalah alasan kenapa senyumku selalu ada saat bersama mu, dan selamanya kamu akan menjadi rumah kedua saat aku lagi lelah dengan duniaku."</p>
+                        <span class="heart-icon">💖</span>
+                    </div>
+                    <p class="footer-text">
+                        Terima kasih sudah ada di sini.<br>
+                        Love, Nafakuu
+                    </p>
+                    <button class="button" onclick="showSlide(1)">Lihat Kenangan Kita! ✨</button>
+                `
+            },
+
+            // SLIDE 1: GALERI BAGIAN 1 (Konten dari gallery-part1.html Anda)
+            {
+                id: 'gallery1',
+                html: `
+                    <div class="gallery-container">
+                        <h1>📸 Awal Kita Bermain Bersama (1/3)</h1>
+                        <p>Mulai dari sini, semuanya terasa baru dan indah. Ini adalah lembaran pertama kita. ✨</p>
+                        <div class="photo-grid">
+                            <div class="photo-item"><img src="Images/foto1A.png" alt="Foto Pertama"><div class="photo-caption">✨</div></div>
+                            <div class="photo-item"><img src="Images/foto2A.png" alt="Foto Kedua"><div class="photo-caption">✨</div></div>
+                            <div class="photo-item"><img src="Images/foto3A.png" alt="Kenangan 3"><div class="photo-caption">✨</div></div>
+                            <div class="photo-item"><img src="Images/foto4A.png" alt="Kenangan 4"><div class="photo-caption">✨</div></div>
+                            <div class="photo-item"><img src="Images/foto5A.png" alt="Kenangan 5"><div class="photo-caption">✨</div></div>
+                            <div class="photo-item"><img src="Images/foto6A.png" alt="Kenangan 6"><div class="photo-caption">✨</div></div>
+                        </div>
+                        <p class="gallery-footer">Makasih udh jadi bagian dari kebahagian aku, kalo gada kamu mungkin aku ga bisa bahagia kaya gini krna jujur aku sama sekali gatau cara buat deketin cewe dan selang beberapa hari setelah chatingan terus sama kamu itu aku mulai ada rasa suka sama kamu dan aku gatau cara ngungkapinnya nah disitu aku mulai ngegombalin kamu kan dan disitu lah aku mulai suka sama kamu sampe lah sekarang aku masih suka sama kamu, maaf kalo aku suka ovt gajelas, jujur aku takut kamu risih sama ovt aku ini karna aku liat cewe di tiktok itu pada ga suka kalo cowonya ovtn gitu makanya aku takutnya gitu maaf yah kalo aku punya banyak salah sama kamu, jujur waktu aku pacaran pertama kali itu aku ovtan banget dari yang sekarang dulu itu dia mutusin aku karna aku terlalu posesif sama ovtan makanya aku takut kaya dulu lagi hehe, lanjut slide berikut yahhh Sayanggg</p>
+                        <button class="button" onclick="showSlide(2)">Lanjut ke Bagian 2 👉</button>
+                        <button class="button back-button" onclick="showSlide(0)">Kembali ke Pesan ❤️</button>
+                    </div>
+                `
+            },
+
+            // SLIDE 2: GALERI BAGIAN 2 (Konten dari gallery-part2.html Anda)
+            {
+                id: 'gallery2',
+                html: `
+                    <div class="gallery-container">
+                        <h1>🧭 Petualangan Kita (2/3)</h1>
+                        <p>Semua Foto Kenangan Kita Saat Bermain Bersama 🌍</p>
+                        <div class="photo-grid">
+                            <div class="photo-item"><img src="Images/foto1B.png" alt="Foto Liburan"><div class="photo-caption">🌍</div></div>
+                            <div class="photo-item"><img src="Images/foto2B.png" alt="Foto Pantai"><div class="photo-caption">🌍</div></div>
+                            <div class="photo-item"><img src="Images/foto3B.png" alt="Kenangan 3"><div class="photo-caption">🌍</div></div>
+                            <div class="photo-item"><img src="Images/foto4B.png" alt="Kenangan 4"><div class="photo-caption">🌍</div></div>
+                            <div class="photo-item"><img src="Images/foto5B.png" alt="Kenangan 5"><div class="photo-caption">🌍</div></div>
+                            <div class="photo-item"><img src="Images/foto6B.png" alt="Kenangan 6"><div class="photo-caption">🌍</div></div>
+                        </div>
+                        <p class="gallery-footer">disini aku sangat beruntung banget waktu ketemu kamu, jujur waktu aku ngeliat kamu sambil senyum aku mikir, nanti hubungan ini bisa bertahan lama ga yah, aku gamau kalo ini berakhir dengan yang pernah aku alami sebelumnya, kalo bisa hubungan ini aku gamau berakhir sama sekali aku mau hubungan ini lebih lama kalo bisa sampe aku selesai kuliah atau sampe hidup aku selesai tapi aku juga gabisa maksa itu aku cuman bisa berharap kaya gitu aja, next yahhh ke slide terakhir Sayanggg</p>
+                        <button class="button" onclick="showSlide(3)">Lanjut ke Bagian Akhir 🎉</button>
+                        <button class="button back-button-small" onclick="showSlide(1)">Kembali ke Bagian 1</button>
+                    </div>
+                `
+            },
+
+            // SLIDE 3: GALERI BAGIAN 3 (Konten dari gallery-part3.html Anda)
+            {
+                id: 'gallery3',
+                html: `
+                    <div class="gallery-container">
+                        <h1>💖 Momen Tak Terlupakan (3/3)</h1>
+                        <p>Terima kasih sudah menjadi bagian terbaik dalam hidupku. Makasih udh mau nemenin aku main walau kamu sibuk. 💮 </p>
+                        <div class="photo-grid">
+                            <div class="photo-item"><img src="Images/foto1c.png" alt="Momen Spesial"><div class="photo-caption">💮</div></div>
+                            <div class="photo-item"><img src="Images/foto2c.png" alt="Foto Terbaru"><div class="photo-caption">💮</div></div>
+                            <div class="photo-item"><img src="Images/foto3c.png" alt="Kenangan 3"><div class="photo-caption">💮</div></div>
+                            <div class="photo-item"><img src="Images/foto4c.png" alt="Kenangan 4"><div class="photo-caption">💮</div></div>
+                            <div class="photo-item"><img src="Images/foto5c.png" alt="Kenangan 5"><div class="photo-caption">💮</div></div>
+                            <div class="photo-item"><img src="Images/foto6c.png" alt="Kenangan 6"><div class="photo-caption">💮</div></div>
+                        </div>
+                        <p class="gallery-footer">Aku sayang sama kamu, maaf kalo aku ga begitu baik sama kamu aku selalu ngebuat kamu nangis jujur saat kamu nangis aku bingung harus ngapain karna kita bejauhan kaya gini kalo pun deket aku pasti bakal nyamperin kamu buat nenangin diri kamu, maaf kalo aku blm bisa jadi yang terbaik kaya cowo di luaran sana, kadang kalo ngeliat cowo yang bisa ngetreet cewenya dengan baik aku mikir apa aku udh kaya gitu yah kayanya aku belum kaya gitu ke cewe aku, aku bingung kadang harus gimana maaf kalo belum bisa ngasi barang yang berharga buat kamu. nahh udh berakhir nihh makasih yah udh baca sampai akhirr hehee babay sayangg see you next website yang aku buat💖💖</p>
+                        <button class="button" onclick="showSlide(0)">Selesai, Kembali ke Pesan Utama ❤️</button>
+                        <button class="button back-button-small" onclick="showSlide(2)">Kembali ke Bagian 2</button>
+                    </div>
+                `
+            }
+        ];
+
+        let currentSlide = 0;
+        const contentArea = document.getElementById('content-area');
+        const audio = document.getElementById('background-music');
+
+        // Fungsi utama untuk mengganti konten tanpa memuat ulang halaman
+        function showSlide(index) {
+            currentSlide = index;
+            // Ganti konten HTML di dalam div 'content-area'
+            contentArea.innerHTML = slides[index].html; 
+            
+            // Atur class container berdasarkan konten (intro atau galeri)
+            if (index > 0) {
+                // Tambahkan kelas gallery-container untuk lebar galeri
+                contentArea.classList.add('gallery-container');
+                contentArea.classList.remove('container');
+            } else {
+                // Gunakan kelas container standar untuk halaman intro
+                contentArea.classList.remove('gallery-container');
+                contentArea.classList.add('container');
+            }
+            window.scrollTo(0, 0); // Gulir ke atas halaman baru
+        }
+
+        // Pemicu Musik (Autoplay Fix)
+        document.body.addEventListener('click', function() {
+            if (audio.paused) {
+                audio.play().catch(error => {
+                    console.log("Autoplay diblokir");
+                });
+            }
+        });
+
+        // Tampilkan slide awal saat pertama kali dimuat
+        showSlide(0); 
+    </script>
+</body>
+</html>
