@@ -23,7 +23,7 @@
 
     
     <script>
-        // Data konten untuk setiap halaman/slide (Total 4 Slide)
+        // Data konten untuk setiap halaman/slide (Total 6 Slide: 0, 1, 2, 3, 4, 5)
         const slides = [
             // SLIDE 0: INTRO (Pesan Utama)
             {
@@ -47,12 +47,12 @@
                 `
             },
 
-            // SLIDE 1: GALERI BAGIAN 1 (Konten dari gallery-part1.html Anda)
+            // SLIDE 1: GALERI BAGIAN 1
             {
                 id: 'gallery1',
                 html: `
                     <div class="gallery-container">
-                        <h1>📸 Awal Kita Bermain Bersama (1/3)</h1>
+                        <h1>📸 Awal Kita Bermain Bersama (1/5)</h1>
                         <p>Mulai dari sini, semuanya terasa baru dan indah. Ini adalah lembaran pertama kita. ✨</p>
                         <div class="photo-grid">
                             <div class="photo-item"><img src="Images/foto1A.png" alt="Foto Pertama"><div class="photo-caption">✨</div></div>
@@ -69,12 +69,12 @@
                 `
             },
 
-            // SLIDE 2: GALERI BAGIAN 2 (Konten dari gallery-part2.html Anda)
+            // SLIDE 2: GALERI BAGIAN 2
             {
                 id: 'gallery2',
                 html: `
                     <div class="gallery-container">
-                        <h1>🧭 Petualangan Kita (2/3)</h1>
+                        <h1>🧭 Petualangan Kita (2/5)</h1>
                         <p>Semua Foto Kenangan Kita Saat Bermain Bersama 🌍</p>
                         <div class="photo-grid">
                             <div class="photo-item"><img src="Images/foto1B.png" alt="Foto Liburan"><div class="photo-caption">🌍</div></div>
@@ -85,18 +85,18 @@
                             <div class="photo-item"><img src="Images/foto6B.png" alt="Kenangan 6"><div class="photo-caption">🌍</div></div>
                         </div>
                         <p class="gallery-footer">disini aku sangat beruntung banget waktu ketemu kamu, jujur waktu aku ngeliat kamu sambil senyum aku mikir, nanti hubungan ini bisa bertahan lama ga yah, aku gamau kalo ini berakhir dengan yang pernah aku alami sebelumnya, kalo bisa hubungan ini aku gamau berakhir sama sekali aku mau hubungan ini lebih lama kalo bisa sampe aku selesai kuliah atau sampe hidup aku selesai tapi aku juga gabisa maksa itu aku cuman bisa berharap kaya gitu aja, next yahhh ke slide terakhir Sayanggg</p>
-                        <button class="button" onclick="showSlide(3)">Lanjut ke Bagian Akhir 🎉</button>
+                        <button class="button" onclick="showSlide(3)">Lanjut ke Bagian 3 🎉</button>
                         <button class="button back-button-small" onclick="showSlide(1)">Kembali ke Bagian 1</button>
                     </div>
                 `
             },
 
-            // SLIDE 3: GALERI BAGIAN 3 (Konten dari gallery-part3.html Anda)
+            // SLIDE 3: GALERI BAGIAN 3 (SUDAH DIPERBARUI LINK KE SLIDE 4)
             {
                 id: 'gallery3',
                 html: `
                     <div class="gallery-container">
-                        <h1>💖 Momen Tak Terlupakan (3/3)</h1>
+                        <h1>💖 Momen Tak Terlupakan (3/5)</h1>
                         <p>Terima kasih sudah menjadi bagian terbaik dalam hidupku. Makasih udh mau nemenin aku main walau kamu sibuk. 💮 </p>
                         <div class="photo-grid">
                             <div class="photo-item"><img src="Images/foto1c.png" alt="Momen Spesial"><div class="photo-caption">💮</div></div>
@@ -106,9 +106,53 @@
                             <div class="photo-item"><img src="Images/foto5c.png" alt="Kenangan 5"><div class="photo-caption">💮</div></div>
                             <div class="photo-item"><img src="Images/foto6c.png" alt="Kenangan 6"><div class="photo-caption">💮</div></div>
                         </div>
-                        <p class="gallery-footer">Aku sayang sama kamu, maaf kalo aku ga begitu baik sama kamu aku selalu ngebuat kamu nangis jujur saat kamu nangis aku bingung harus ngapain karna kita bejauhan kaya gini kalo pun deket aku pasti bakal nyamperin kamu buat nenangin diri kamu, maaf kalo aku blm bisa jadi yang terbaik kaya cowo di luaran sana, kadang kalo ngeliat cowo yang bisa ngetreet cewenya dengan baik aku mikir apa aku udh kaya gitu yah kayanya aku belum kaya gitu ke cewe aku, aku bingung kadang harus gimana maaf kalo belum bisa ngasi barang yang berharga buat kamu. nahh udh berakhir nihh makasih yah udh baca sampai akhirr hehee babay sayangg see you next website yang aku buat💖💖</p>
-                        <button class="button" onclick="showSlide(0)">Selesai, Kembali ke Pesan Utama ❤️</button>
+                        <p class="gallery-footer">Aku sayang sama kamu, maaf kalo aku ga begitu baik sama kamu aku selalu ngebuat kamu nangis jujur saat kamu nangis aku bingung harus ngapain karna kita bejauhan kaya gini kalo pun deket aku pasti bakal nyamperin kamu buat nenangin diri kamu, maaf kalo aku blm bisa jadi yang terbaik kaya cowo di luaran sana, kadang kalo ngeliat cowo yang bisa ngetreet cewenya dengan baik aku mikir apa aku udh kaya gitu yah kayanya aku belum kaya gitu ke cewe aku, aku bingung kadang harus gimana maaf kalo belum bisa ngasi barang yang berharga buat kamu. next slide yahhh Sayanggg</p>
+                        <button class="button" onclick="showSlide(4)">Lanjut ke Bagian 4 ➡️</button> 
                         <button class="button back-button-small" onclick="showSlide(2)">Kembali ke Bagian 2</button>
+                    </div>
+                `
+            },
+            
+            // SLIDE 4: GALERI BARU (4/5) - Menggunakan placeholder untuk foto
+            {
+                id: 'gallery4',
+                html: `
+                    <div class="gallery-container">
+                        <h1>🎁 Miss This Moment(4/5)</h1>
+                        <p>Beberapa momen yang tidak kalah berharga, hanya ada aku dan kamu. 🥳</p>
+                        <div class="photo-grid">
+                            <div class="photo-item"><img src="Images/foto1D.png" alt="Kenangan D1"><div class="photo-caption">🎁</div></div>
+                            <div class="photo-item"><img src="Images/foto2D.png" alt="Kenangan D2"><div class="photo-caption">🎁</div></div>
+                            <div class="photo-item"><img src="Images/foto3D.png" alt="Kenangan D3"><div class="photo-caption">🎁</div></div>
+                            <div class="photo-item"><img src="Images/foto4D.png" alt="Kenangan D4"><div class="photo-caption">🎁</div></div>
+                            <div class="photo-item"><img src="Images/foto5D.png" alt="Kenangan D5"><div class="photo-caption">🎁</div></div>
+                            <div class="photo-item"><img src="Images/foto6D.png" alt="Kenangan D6"><div class="photo-caption">🎁</div></div>
+                        </div>
+                        <p class="gallery-footer">Sayangg, disini aku cuman minta maaf kalo kamu blm bisa kaya temen kamu yang punya pacar ngajak cewenya jalan" kemana mana, aku juga pengen ngajak kamu jalan kaya ke cafe atau kemana gitu tapi harus kehalan jarak yang jauh maaf yah harus ketemu cowo yang rumahnya jauh kaya aku gini, kadang tiap ngeliaat orang pacaran di jalan tuh aku mikir aku sama nafa bisa ga yah nanti kaya gini, pengenn banget aku bisa jajanin kamu dari aku sendiri kadang kalo kamu blm makan tuh pengen aku gojekin tapi ragu dan bingung juga suka ga yah kalo aku gojekin nanti temen aku sempet bilang gini ke aku minimal gojekin kek cewe mu tuh beliin makanan atau beliin barang gitu buat dia jangan rbx terus sekarang udh kan aku beliin kamu barang daripada aku isiin kamu rbx lagi, kadang aku ngerasa masih kurang buat ngasi kamu sesuatu itu wish list aku aja masih ada barang barang yang pengen aku beli buat kamu. hihihi maaf yah terkesan alay banget next slide yah sayang </p>
+                        <button class="button" onclick="showSlide(5)">Lanjut ke Bagian Akhir 🎉</button>
+                        <button class="button back-button-small" onclick="showSlide(3)">Kembali ke Bagian 3</button>
+                    </div>
+                `
+            },
+            
+            // SLIDE 5: GALERI AKHIR (5/5)
+            {
+                id: 'gallery5',
+                html: `
+                    <div class="gallery-container">
+                        <h1>💍 Khusus Foto Kamu(5/5)</h1>
+                        <p>Ini adalah slide penutup untuk kenangan lama, mari kita buat kenangan baru! 🥰</p>
+                        <div class="photo-grid">
+                            <div class="photo-item"><img src="Images/foto1E.jpg" alt="Akhir E1"><div class="photo-caption">💍</div></div>
+                            <div class="photo-item"><img src="Images/foto2E.jpg" alt="Akhir E2"><div class="photo-caption">💍</div></div>
+                            <div class="photo-item"><img src="Images/foto3E.png" alt="Akhir E3"><div class="photo-caption">💍</div></div>
+                            <div class="photo-item"><img src="Images/foto4E.png" alt="Akhir E4"><div class="photo-caption">💍</div></div>
+                            <div class="photo-item"><img src="Images/foto5E.png" alt="Akhir E5"><div class="photo-caption">💍</div></div>
+                            <div class="photo-item"><img src="Images/foto6E.png" alt="Akhir E6"><div class="photo-caption">💍</div></div>
+                        </div>
+                        <p class="gallery-footer">maaf kalo aku kesannya maksa buat nurutin kemauan aku tadi pagi, mulai sekarng aku ga lagi buat maksa kaya gitu, sebenernya aku mikirin kesehatan kamu daripada kesehatan aku sendiri kamu begadang sampe lewat jam 12 trus, waktu buat tugas juga lewat jam 12 trus tuh tidur kayanya, aku juga gatau gimana karna aku udh tidur duluan, aku juga pengen ko bisa begadang kaya gitu tapi aku harus ngelawan asam lambung aku yang udh parah gini dokter waktu itu bilang jangan begadang terus organ kamu harus istirahat juga jangan di paksa begadang semua makanan kesukaan aku yang ngebuat asam lambung naik gabisa aku makan, maaf banget buat semuanya sayang aku blm bisa ngertiin kamu aku cuman bisa marah doang, maaf blm bisa jadi yang kamu harapkan yah sayang. sampe disini dulu website ini ditunggu yah next website aku buat kamu</p>
+                        <button class="button" onclick="showSlide(0)">Selesai, Kembali ke Pesan Utama ❤️</button>
+                        <button class="button back-button-small" onclick="showSlide(4)">Kembali ke Bagian 4</button>
                     </div>
                 `
             }
